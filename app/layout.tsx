@@ -16,7 +16,7 @@ const playfair = Playfair_Display({
 })
 
 export const metadata: Metadata = {
-  title: 'Geprek Nusantara | Ayam Geprek Premium',
+  title: 'Geprek rabbdev | Ayam Geprek Premium',
   description: 'Nikmati sensasi ayam geprek pedas dengan sambal khas homemade. Geprek Nusantara - Ayam Geprek yang Bikin Nagih!',
   keywords: ['ayam geprek', 'geprek pedas', 'makanan pedas', 'street food', 'UMKM', 'kuliner Indonesia'],
   authors: [{ name: 'Geprek Nusantara' }],
@@ -24,14 +24,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'id_ID',
-    url: 'https://gepreknusantara.com',
-    title: 'Geprek Nusantara | Ayam Geprek Premium',
+    url: 'https://contohwebsiteumkm.vercel.app',
+    title: 'Geprek rabbdev | Ayam Geprek Premium',
     description: 'Nikmati sensasi ayam geprek pedas dengan sambal khas homemade',
-    siteName: 'Geprek Nusantara',
+    siteName: 'Geprek rabbdev',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Geprek Nusantara | Ayam Geprek Premium',
+    title: 'Geprek rabbdev | Ayam Geprek Premium',
     description: 'Nikmati sensasi ayam geprek pedas dengan sambal khas homemade',
   },
   robots: {
